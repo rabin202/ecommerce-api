@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+.env.*
+
+# IDEs
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type Checkers
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build / Distribution
+build/
+dist/
+*.egg-info/
+
+# SQLAlchemy
+*.db
+*.sqlite3
+
+# Alembic
+alembic/versions/__pycache__/
+
+# Redis
+dump.rdb
+
+# Sentry
+.sentryclirc
+
+# Uploaded Files (if your project stores uploads locally)
+uploads/
+media/
+storage/
+
+# Temporary Files
+tmp/
+temp/
+
+# Secrets
+secrets.json
+credentials.json
+
+# PyCharm
+*.iml
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Windows
+Desktop.ini
